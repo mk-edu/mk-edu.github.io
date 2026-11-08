@@ -79,7 +79,7 @@ If any of these happens, the Operator may stop judging. When it does, it stops j
 ## Article 9 (No warranty, and limits on liability)
 
 1. AI judgments can be wrong. The Operator does not warrant that judgments are correct, that the App fits your purpose, or that the App is always available without interruption.
-2. The App never deletes photos automatically. A photo moves to iOS "Recently Deleted" only when you review the candidates and tap "Delete". For 30 days after that, you can restore it from the Photos app. Please review the candidates before you delete.
+2. The App never deletes photos automatically. A photo moves to iOS "Recently Deleted" only when you review the candidates and tap "Delete". For about 30 days after that (as iOS provides), you can restore it from the Photos app. Please review the candidates before you delete.
 3. The Operator is liable, as required by law, for damage caused to you by the Operator's intent or negligence.
 
 ## Article 10 (Changes to these terms)
