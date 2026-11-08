@@ -6,10 +6,10 @@ layout: default
 {% assign en_base = ja_base | append: "en/" %}
 {% if page.lang == "en" %}
   {% assign base = en_base %}{% assign other_base = ja_base %}{% assign other_label = "日本語" %}
-  {% assign t_overview = "Overview" %}{% assign t_support = "Support" %}{% assign t_privacy = "Privacy Policy" %}
+  {% assign t_overview = "Overview" %}{% assign t_support = "Support" %}{% assign t_privacy = "Privacy Policy" %}{% assign t_terms = "Terms of Use" %}
 {% else %}
   {% assign base = ja_base %}{% assign other_base = en_base %}{% assign other_label = "English" %}
-  {% assign t_overview = "概要" %}{% assign t_support = "サポート" %}{% assign t_privacy = "プライバシーポリシー" %}
+  {% assign t_overview = "概要" %}{% assign t_support = "サポート" %}{% assign t_privacy = "プライバシーポリシー" %}{% assign t_terms = "利用規約" %}
 {% endif %}
 {% assign sub = page.url | remove_first: base %}
 <div class="app-head">
@@ -21,5 +21,6 @@ layout: default
   <li><a href="{{ base }}"{% if page.url == base %} aria-current="page"{% endif %}>{{ t_overview }}</a></li>
   <li><a href="{{ base }}support/"{% if page.url contains "/support/" %} aria-current="page"{% endif %}>{{ t_support }}</a></li>
   <li><a href="{{ base }}privacy/"{% if page.url contains "/privacy/" %} aria-current="page"{% endif %}>{{ t_privacy }}</a></li>
+  {% if app.terms %}<li><a href="{{ base }}terms/"{% if page.url contains "/terms/" %} aria-current="page"{% endif %}>{{ t_terms }}</a></li>{% endif %}
 </ul>
 {{ content }}

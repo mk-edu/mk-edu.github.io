@@ -7,3 +7,13 @@
   # App Store で公開したら URL を入れる（空のあいだはボタンを出さない）
   app_store_url:
   support_form_url: https://docs.google.com/forms/d/e/1FAIpQLSeLV4CmdWpjvarc5icV1P8Pl4UqVVJmBF2Le1CJ7SiUtS2rWQ/viewform
+- slug: cullwise
+  name: Cullwise
+  tagline: 消していい写真を、自分の基準でAIが判定
+  tagline_en: AI judges photos by your own rules
+  icon: /apps/cullwise/icon.png
+  # App Store で公開したら URL を入れる（空のあいだはボタンを出さない）
+  app_store_url:
+  support_form_url: https://docs.google.com/forms/d/e/1FAIpQLSfEosx28442_QUPRs94vMHxhw5pcN-3NV2D82js_Zv-Q9vqIQ/viewform
+  # 利用規約のページ（apps/<slug>/terms/）があるときだけ true。タブに「利用規約」が出る
+  terms: true
