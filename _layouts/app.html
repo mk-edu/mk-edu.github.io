@@ -15,7 +15,7 @@ layout: default
 <div class="app-head">
   <img src="{{ app.icon }}" alt="">
   <div><div class="name">{{ app.name }}</div><div class="tag">{% if page.lang == "en" and app.tagline_en %}{{ app.tagline_en }}{% else %}{{ app.tagline }}{% endif %}</div></div>
-  <a class="lang-switch" href="{{ other_base }}{{ sub }}" hreflang="{% if page.lang == 'en' %}ja{% else %}en{% endif %}">{{ other_label }}</a>
+  {% unless app.ja_only %}<a class="lang-switch" href="{{ other_base }}{{ sub }}" hreflang="{% if page.lang == 'en' %}ja{% else %}en{% endif %}">{{ other_label }}</a>{% endunless %}
 </div>
 <ul class="tabs">
   <li><a href="{{ base }}"{% if page.url == base %} aria-current="page"{% endif %}>{{ t_overview }}</a></li>
