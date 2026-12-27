@@ -10,7 +10,7 @@ icon: /apps/nearie/icon.png
 
 # サポート
 
-Nearie は、部屋のまわりの店や駅まで、歩いて何分かかるかを調べる iPhone アプリです。
+Nearieは、物件から駅やスーパーまで歩いて何分かを調べて比べるiPhoneアプリです。
 
 <div class="card" markdown="1">
 
