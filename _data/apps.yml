@@ -19,9 +19,10 @@
   terms: true
 - slug: nearie
   name: Nearie
-  tagline: 部屋のまわりを、歩く時間で調べる
+  tagline: 物件のまわりを歩く時間で比べる
   icon: /apps/nearie/icon.png
-  app_store_url: https://apps.apple.com/jp/app/id6758537591
+  # バージョン2が App Store に出たら https://apps.apple.com/jp/app/id6758537591 を入れる（今は前の版が出るため、ボタンを出さない）
+  app_store_url:
   support_form_url: https://docs.google.com/forms/d/e/1FAIpQLScd4jaMnFvPjh0hWp0Z3IHCQgUZTff3NA8Eno5VI00KRYgr8Q/viewform
   terms: true
   # 英語版（apps/<slug>/en/）がないときだけ true。日英の切り替えを出さない
